@@ -1,0 +1,46 @@
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+ENV/
+
+# Local configuration and logs
+*.log
+logs/
+config.local.*
+settings.local.*
+
+# Temporary files
+*.tmp
+*.bak
+*.old
+*.swp
+.DS_Store
+Thumbs.db
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Local databases and caches
+*.db
+*.sqlite
+*.sqlite3
+cache/
+_CACHE/
+
+# Build outputs
+build/
+dist/
+out/
